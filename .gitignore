@@ -1,0 +1,21 @@
+# Dependencies (the agent itself is a single index.html; tests use plain Node)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local exports of itineraries — your closed doors stay yours
+exports/
+*.local.md
